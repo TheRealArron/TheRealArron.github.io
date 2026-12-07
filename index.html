@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arron Regin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Noto+Sans+JP:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE personal site for recruiters and engineers: confident, exact, quiet
+   IDEA a Swiss timetable of measured work: every project hangs off the number it was judged by
+   PICTURE English NVD advisories paired with Japanese JVN advisories, IDs masked, as in his research
+   COLOUR white, black, signal red #e4002b, one grey; night #0e0e0e
+   TYPE Archivo expanded 800 display + Archivo text, Noto Sans JP for Japanese
+   LAYOUT name band across the top, pairing picture full width under it, then ruled timetable rows */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e0e0e);--ink:light-dark(#0e0e0e,#f2f2f2);--grey:light-dark(#6b6b6b,#9a9a9a);--rule:light-dark(#0e0e0e,#f2f2f2);--soft:light-dark(#ececec,#262626);--red:#e4002b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--red)}
+a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin-inline:auto}
+h2{font:800 clamp(28px,4vw,40px)/1.05 Archivo,sans-serif;font-stretch:112%;letter-spacing:-.02em;margin:0 0 28px;border-top:6px solid var(--rule);padding-top:14px}
+.jp{font-family:"Noto Sans JP",sans-serif}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;padding-top:18px;padding-bottom:18px;border-bottom:1px solid var(--soft)}
+.top b{font-weight:800;font-stretch:112%;letter-spacing:-.01em}
+.nav{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:15px}
+.nav a{text-decoration:none;padding:10px 0}
+.hero{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:24px 48px;align-items:end}
+.hero h1{font:800 clamp(52px,9vw,112px)/.95 Archivo,sans-serif;font-stretch:118%;letter-spacing:-.03em;margin:0}
+.hero h1 span{color:var(--red)}
+.lede{font-size:clamp(17px,1.6vw,19px);max-width:34em;margin:0}
+.seek{font-weight:700;margin:14px 0 0;font-size:17px}
+.facts{display:flex;flex-wrap:wrap;gap:6px 18px;margin:18px 0 0;padding:0;list-style:none;color:var(--grey);font-size:15px}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:2px solid var(--ink);font-weight:700;text-decoration:none}
+.btn.red{background:var(--red);border-color:var(--red);color:#fff}
+.btn:hover{background:var(--ink);color:var(--bg)}
+.btn.red:hover{background:var(--ink);border-color:var(--ink)}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band top">
+  <div class="wrap" style="width:100%;display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between">
+    <b>Arron Regin</b>
+    <nav class="nav" aria-label="Sections"><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#research">Research</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+  </div>
+</header>
+
+<section class="band" style="padding-bottom:20px">
+  <div class="wrap hero">
+    <h1>Arron<br>Regin<span>.</span></h1>
+    <div>
+      <p class="lede">Computer science student at Waseda University who builds data pipelines, retrieval systems and the tests that prove they work. I measure before I claim, and I publish the numbers that don't flatter me too.</p>
+      <p class="seek">Looking for ML platform, data and backend engineering internships in Tokyo.</p>
+      <ul class="facts"><li>Tokyo, Japan</li><li>B.Eng. CS and Communications Engineering, 2024–2028</li><li>Japanese permanent resident</li><li>English and Japanese</li></ul>
+      <div class="links"><a class="btn red" href="https://github.com/TheRealArron">GitHub</a><a class="btn" href="https://www.linkedin.com/in/arron-regin-630883323">LinkedIn</a><a class="btn" href="#contact">Email</a></div>
+    </div>
+  </div>
+</section>
+
+
+<style>
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));gap:0;border-top:6px solid var(--rule)}
+.num{padding:18px 20px 20px 0;border-bottom:1px solid var(--soft)}
+.num b{display:block;font:800 clamp(34px,4.4vw,52px)/1 Archivo,sans-serif;font-stretch:112%;letter-spacing:-.02em;white-space:nowrap}
+.num b em{font-style:normal;color:var(--red)}
+.num span{display:block;color:var(--grey);font-size:15px;margin-top:8px;max-width:20em}
+</style>
+<section class="band" style="padding-top:12px" aria-label="Key figures">
+  <div class="wrap nums">
+    <div class="num"><b>53,000<em>/s</em></b><span><a href="#sentinel">Sentinel RAG</a>: syslog lines parsed and correlated by my Go ingestor, 27 MB peak memory</span></div>
+    <div class="num"><b>0.936</b><span><a href="#sentinel">Sentinel RAG</a>: hit@5 on a 47-query evaluation set I wrote, up from 0.915</span></div>
+    <div class="num"><b>3,000<em>×</em></b><span><a href="#sentinel">Sentinel RAG</a>: attack-graph path after fixing a cubic loop, 330 s down to 0.11 s</span></div>
+    <div class="num"><b>880<em>+</em></b><span><a href="#sentinel">Sentinel RAG</a> and <a href="#fitdle">Fitdle</a>: automated tests, both solo projects</span></div>
+  </div>
+</section>
+
+<style>
+.row{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:12px 40px;padding:26px 0;border-bottom:1px solid var(--soft)}
+.row:first-of-type{padding-top:4px}
+.k b{display:block;font:800 clamp(30px,3.6vw,44px)/1 Archivo,sans-serif;font-stretch:112%;letter-spacing:-.02em;color:var(--red);white-space:nowrap}
+.k span{display:block;color:var(--grey);font-size:14px;margin-top:8px}
+.row h3{font:800 22px/1.2 Archivo,sans-serif;font-stretch:108%;margin:0 0 4px;letter-spacing:-.01em}
+.meta{color:var(--grey);font-size:15px;margin:0 0 12px}
+.row ul{margin:0;padding-left:1.1em;max-width:70ch}
+.row li{margin-bottom:6px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;padding:0;list-style:none}
+.tags li{font-size:13px;padding:3px 10px;background:var(--soft);margin:0}
+.lnk{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:12px;font-size:15px;font-weight:700}
+.lnk a{padding:8px 0}
+@media(max-width:700px){.row{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="work">
+  <div class="wrap">
+    <h2>Projects</h2>
+
+    <article class="row" id="sentinel">
+      <div class="k"><b>47k lines</b><span>sole author, 600+ tests, CI on every push</span></div>
+      <div>
+        <h3>Sentinel RAG</h3>
+        <p class="meta">Bilingual security-operations engine · Go, Python, FastAPI, ChromaDB</p>
+        <ul>
+          <li>A Go ingestor, standard library only, parses and correlates syslog at about 53,000 lines per second in constant memory and feeds a Python service that matches events against English and Japanese security advisories through cross-lingual retrieval.</li>
+          <li>I wrote a 47-query evaluation set instead of trusting reported quality. It exposed silent token truncation; fixing it raised hit@5 from 0.915 to 0.936. I also documented the weak spot: English to Japanese retrieval finds 6 of 20 in the top five, while Japanese to English finds 12 of 12.</li>
+          <li>I benchmarked Go against Python regex expecting Go to win. Python was 1.8× faster per match, so I published that and re-based the decision on RE2's linear-time guarantee: a ReDoS input costing Python 5.16 s costs Go about a microsecond.</li>
+          <li>Audited my own system and fixed a CSRF hole, a detection bypass via attacker-chosen usernames, and a cubic attack-graph path (330 s to 0.11 s on 1,600 events).</li>
+        </ul>
+        <div class="lnk"><a href="https://github.com/TheRealArron/sentinel-rag">Source on GitHub</a></div>
+      </div>
+    </article>
+
+    <article class="row" id="fitdle">
+      <div class="k"><b>7 of 7</b><span>attack classes tried on the live site, all blocked</span></div>
+      <div>
+        <h3>Fitdle</h3>
+        <p class="meta">Daily deduction game, live in production · Next.js, TypeScript, Supabase</p>
+        <ul>
+          <li>Server-authoritative design: every result is computed on the server from HMAC-signed sessions, the answer schedule never reaches the browser (a build-time bundle scan enforces it), and Postgres row-level security blocks all writes from the client.</li>
+          <li>A ten-stage CI pipeline with browser smoke tests in dev and production modes, added after 220 passing tests coexisted with three features broken in production.</li>
+          <li>Cut first-load JavaScript by 30%, verified by what the browser actually downloaded. About 11.4k lines and 288 tests, built alone.</li>
+        </ul>
+        <div class="lnk"><a href="https://fitdle-rouge.vercel.app/">Play it</a><a href="https://github.com/TheRealArron/Fitdle">Source on GitHub</a></div>
+      </div>
+    </article>
+
+    <article class="row">
+      <div class="k"><b>0 PII</b><span>sent to the language model</span></div>
+      <div>
+        <h3>Waseda Study Hub</h3>
+        <p class="meta">GDG on Campus Waseda, backend team · FastAPI, Firestore, Next.js</p>
+        <ul>
+          <li>A model turns a free-text request into schema-constrained JSON criteria; deterministic weighted scoring then ranks real student profiles. The model interprets intent but never picks students and never sees personal data.</li>
+        </ul>
+        <div class="lnk"><a href="https://waseda-study-hub.vercel.app/">Open the app</a></div>
+      </div>
+    </article>
+
+    <article class="row">
+      <div class="k"><b>48 hours</b><span>Champion, GDGoC Summer DevSprint 2026</span></div>
+      <div>
+        <h3>GovSim</h3>
+        <p class="meta">Policy simulation tool · React, Next.js, deck.gl</p>
+        <ul>
+          <li>On a four-person team across four time zones, I helped design the interface, built the pitch deck design and presentation layout, and contributed to the front end and its integration with the team's ML backend.</li>
+        </ul>
+        <div class="lnk"><a href="https://devpost.com/software/govsim">Devpost entry</a></div>
+      </div>
+    </article>
+
+    <article class="row">
+      <div class="k"><b>1 rover</b><span>hardware side project</span></div>
+      <div>
+        <h3>Raspberry Pi and Arduino rover</h3>
+        <p class="meta">Built from an open-source guide</p>
+        <ul><li>Assembled and wired a camera-equipped rover with a Raspberry Pi and an Arduino, following a published build guide.</li></ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="band" id="experience" style="padding-top:0">
+  <div class="wrap">
+    <h2>Experience</h2>
+
+    <article class="row">
+      <div class="k"><b>2025–now</b><span>part-time, alongside study</span></div>
+      <div>
+        <h3>Green Carbon Inc. · System Development Analyst</h3>
+        <p class="meta">Tokyo · carbon-credit operations platform for rice-farming projects in Southeast Asia</p>
+        <ul>
+          <li>Owned a reporting feature end to end, from user interviews and approved design specs to validation, a role-based confirmation workflow and an audit trail, backed by 90+ tests.</li>
+          <li>Traced a data under-reporting issue to its upstream cause and built a harness to measure it; adopted a colleague's fix that made the failure structurally impossible and retired my own.</li>
+          <li>Wrote a security and technical-debt review of the codebase for leadership and fixed the most serious findings.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="row">
+      <div class="k"><b>50%</b><span>less manual data entry</span></div>
+      <div>
+        <h3>Select, Inc. · AI Engineering Intern</h3>
+        <p class="meta">Remote · Apr – Jul 2025</p>
+        <ul><li>Built an OCR extraction pipeline in Python and OpenCV for Japanese and English invoices, using layout-driven field extraction because full-width characters and vertical text break naive recognition.</li></ul>
+      </div>
+    </article>
+
+    <article class="row">
+      <div class="k"><b>2025–now</b><span>student community</span></div>
+      <div>
+        <h3>Google Developer Groups on Campus, Waseda · Backend Team</h3>
+        <p class="meta">Built the Waseda Study Hub backend</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<style>
+.res{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px 48px}
+.res p{margin:0 0 14px;max-width:62ch}
+.pilot{border:2px solid var(--ink);padding:20px}
+.pilot b{display:block;font:800 clamp(40px,5vw,60px)/1 Archivo,sans-serif;font-stretch:112%}
+.pilot b em{font-style:normal;color:var(--red)}
+.pilot p{color:var(--grey);font-size:15px;margin:10px 0 0}
+@media(max-width:760px){.res{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="research" style="padding-top:0">
+  <div class="wrap">
+    <h2>Research</h2>
+    <div class="res">
+      <div>
+        <h3 style="font:800 22px/1.2 Archivo,sans-serif;margin:0 0 4px">Sakai Laboratory, Waseda University</h3>
+        <p class="meta" style="color:var(--grey);font-size:15px">Research Project student · since October 2026</p>
+        <p>I study language bias in Japanese–English retrieval of security advisories. Earlier work relies on benchmarks or machine translation, so I am building real pairs instead: Japanese <span class="jp">JVN</span> entries matched to English NVD entries by CVE ID, with the IDs masked so a system cannot match on the shared identifier.</p>
+        <p>Queries are written in both languages, and the study is sized with topic set size design. I have presented a paper critique and this research plan at lab seminars.</p>
+      </div>
+      <div class="pilot">
+        <b>22<em>/</em>22</b>
+        <p>In a pilot on Sentinel RAG, the same-language advisory ranked higher every time. That comes from only 5 independent pairs (p = 0.0625), so I treat it as a hypothesis to test at scale, not a result.</p>
+      </div>
+    </div>
+  <style>
+.pic{margin-top:36px}
+.pt{font:800 20px/1.25 Archivo,sans-serif;margin:0 0 14px;max-width:40em}
+.fig{position:relative;height:clamp(250px,30vw,340px)}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.cap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;color:var(--grey);font-size:14px;margin-top:10px;border-top:1px solid var(--soft);padding-top:10px}
+@keyframes pulse{0%,100%{opacity:.25}50%{opacity:1}}
+.lk{animation:pulse 4.8s ease-in-out infinite}
+</style>
+<div class="pic">
+    <h3 class="pt">How the test set is built: the same vulnerability, described once in English and once in Japanese</h3>
+    <div class="fig"><svg id="pairs" role="img" aria-label="English NVD advisories linked to Japanese JVN advisories through masked CVE IDs"></svg></div>
+    <div class="cap"><span>English NVD advisories paired with Japanese JVN advisories by CVE ID, then the IDs masked so search has to match on meaning.</span><span>NVD is the US vulnerability database; JVN is Japan's</span></div>
+  </div>
+  </div>
+</section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:0 32px}
+.sk div{border-top:1px solid var(--soft);padding:14px 0}
+.sk h3{font:700 15px/1.3 Archivo,sans-serif;color:var(--grey);margin:0 0 6px}
+.sk p{margin:0}
+</style>
+<section class="band" id="skills" style="padding-top:0">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <div class="sk">
+      <div><h3>Languages</h3><p>Python, Go, TypeScript, SQL, C</p></div>
+      <div><h3>ML and retrieval</h3><p>PyTorch, scikit-learn, OpenCV, RAG and retrieval evaluation (hit@k, MRR), ChromaDB</p></div>
+      <div><h3>Backend and data</h3><p>FastAPI, Next.js, Prisma, PostgreSQL, Supabase, ETL pipelines</p></div>
+      <div><h3>Infrastructure</h3><p>Linux, Docker, GitHub Actions, Terraform, Google Cloud (Cloud Run, Cloud SQL)</p></div>
+      <div><h3>Testing</h3><p>pytest, Vitest, Go testing under -race, benchmarking</p></div>
+      <div><h3>Spoken</h3><p>English (native), Japanese (JLPT N2 sat December 2026)</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.away{display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:0 32px}
+.away div{border-top:1px solid var(--soft);padding:14px 0}
+.away b{display:block;font-weight:800;font-size:18px}
+.away span{color:var(--grey);font-size:15px}
+</style>
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2>Beyond code</h2>
+    <div class="away">
+      <div><b>Japan U-19 Men's National Cricket Academy</b><span>2021–2025 · represented Japan internationally</span></div>
+      <div><b>Champion, GDGoC Summer DevSprint 2026</b><span>with GovSim</span></div>
+      <div><b>Campus Ambassador, Scale AI</b><span>Waseda University</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.foot{background:var(--ink);color:var(--bg)}
+.foot h2{border-color:var(--bg);color:var(--bg)}
+.foot p{margin:0 0 18px;max-width:40em;font-size:17px}
+.mail{font:800 clamp(22px,3.4vw,38px)/1.15 Archivo,sans-serif;font-stretch:108%;overflow-wrap:anywhere;margin-bottom:22px;display:block}
+.foot .btn{border-color:var(--bg);color:var(--bg)}
+.foot .btn:hover{background:var(--bg);color:var(--ink)}
+#cp{min-height:44px;padding:0 18px;border:2px solid var(--red);background:var(--red);color:#fff;font:700 16px Archivo,sans-serif;cursor:pointer}
+#cp:focus-visible{outline:2px solid var(--bg);outline-offset:3px}
+.small{color:color-mix(in srgb,var(--bg) 60%,var(--ink));font-size:14px;margin-top:28px}
+</style>
+<footer class="band foot" id="contact">
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <p>Open to internships in software, data and ML platform engineering in Tokyo.</p>
+    <span class="mail">arronreginofficial@gmail.com</span>
+    <div class="links"><button id="cp" type="button">Copy email</button><a class="btn" href="https://github.com/TheRealArron">GitHub</a><a class="btn" href="https://www.linkedin.com/in/arron-regin-630883323">LinkedIn</a></div>
+    <p class="small">Arron Regin · Tokyo, Japan</p>
+  </div>
+</footer>
+
+<script>
+{
+  const s=document.getElementById('pairs');
+  const ids=['78','10','52','33','91','46','07','64'];
+  const draw=()=>{
+    const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
+    const n=W<520?4:W<900?6:8,gap=W<520?10:16;
+    const cw=(W-gap*(n-1))/n,ch=Math.min(H*.3,96),y1=24,y2=H-ch-4;
+    let o='<text x="0" y="14" font-size="14" font-weight="700" fill="var(--ink)">NVD · English</text>';
+    o+='<text x="0" y="'+(y2-10)+'" font-size="14" font-weight="700" fill="var(--ink)" font-family="Noto Sans JP,sans-serif">JVN · 日本語</text>';
+    for(let i=0;i<n;i++){
+      const x=i*(cw+gap),cx=x+cw/2,lines=3+(i%2);
+      const doc=(y,jp)=>{let d='<rect x="'+x+'" y="'+y+'" width="'+cw+'" height="'+ch+'" fill="var(--bg)" stroke="var(--ink)" stroke-width="2"/>';
+        d+='<rect x="'+(x+10)+'" y="'+(y+12)+'" width="'+Math.min(cw*.45,60)+'" height="8" fill="'+(jp?'var(--red)':'var(--ink)')+'"/>';
+        for(let k=0;k<lines;k++){const w=(cw-20)*(.55+((i*7+k*3+(jp?2:0))%5)*.09);d+='<rect x="'+(x+10)+'" y="'+(y+30+k*12)+'" width="'+w+'" height="5" fill="var(--grey)" opacity=".55"/>'}
+        return d};
+      o+=doc(y1,false)+doc(y2,true);
+      const my=(y1+ch+y2)/2,pw=Math.min(cw-8,92);
+      o+='<g class="lk" style="animation-delay:'+(i*.6)+'s"><line x1="'+cx+'" y1="'+(y1+ch)+'" x2="'+cx+'" y2="'+y2+'" stroke="var(--red)" stroke-width="2"/>';
+      o+='<rect x="'+(cx-pw/2)+'" y="'+(my-13)+'" width="'+pw+'" height="26" fill="var(--red)"/>';
+      o+='<text x="'+cx+'" y="'+(my+5)+'" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">'+(pw<80?'CVE ██':'CVE-████-'+ids[i])+'</text></g>';
+    }
+    s.innerHTML=o;
+  };
+  const ro=new ResizeObserver(draw);ro.observe(s);
+  const b=document.getElementById('cp');
+  b.addEventListener('click',()=>{
+    try{navigator.clipboard.writeText('arronreginofficial@gmail.com').then(()=>{b.textContent='Copied'},()=>{b.textContent='Select the address above'})}
+    catch(e){b.textContent='Select the address above'}
+    setTimeout(()=>{b.textContent='Copy email'},2200);
+  });
+}
+</script>
+</body>
+</html>
